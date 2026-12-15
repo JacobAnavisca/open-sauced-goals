@@ -1,15 +1,15 @@
 [
   {
     "full_name": "oven-sh/bun",
-    "stargazers_count": 97444,
-    "open_issues_count": 4387,
-    "forks_count": 5244
+    "stargazers_count": 97311,
+    "open_issues_count": 4213,
+    "forks_count": 5228
   },
   {
     "full_name": "godotengine/godot",
-    "stargazers_count": 121936,
-    "open_issues_count": 19249,
-    "forks_count": 27883
+    "stargazers_count": 122199,
+    "open_issues_count": 19234,
+    "forks_count": 27960
   },
   {
     "full_name": "denoland/deno-lambda",
@@ -19,19 +19,19 @@
   },
   {
     "full_name": "yemount/pose-animator",
-    "stargazers_count": 8854,
+    "stargazers_count": 8853,
     "open_issues_count": 51,
-    "forks_count": 968
+    "forks_count": 969
   },
   {
     "full_name": "backstage/backstage",
-    "stargazers_count": 35032,
-    "open_issues_count": 754,
-    "forks_count": 7838
+    "stargazers_count": 35055,
+    "open_issues_count": 729,
+    "forks_count": 7848
   },
   {
     "full_name": "FriendsOfPHP/Goutte",
-    "stargazers_count": 9160,
+    "stargazers_count": 9158,
     "open_issues_count": 137,
     "forks_count": 974
   },
@@ -43,50 +43,50 @@
   },
   {
     "full_name": "python/cpython",
-    "stargazers_count": 78019,
-    "open_issues_count": 9315,
-    "forks_count": 36552
+    "stargazers_count": 76774,
+    "open_issues_count": 9275,
+    "forks_count": 36423
   },
   {
     "full_name": "ruby/ruby",
-    "stargazers_count": 23896,
-    "open_issues_count": 888,
-    "forks_count": 5725
+    "stargazers_count": 23904,
+    "open_issues_count": 899,
+    "forks_count": 5734
   },
   {
     "full_name": "Glimpse/Glimpse",
     "stargazers_count": 2310,
     "open_issues_count": 68,
-    "forks_count": 409
+    "forks_count": 408
   },
   {
     "full_name": "betterspecs/betterspecs",
-    "stargazers_count": 3513,
+    "stargazers_count": 3515,
     "open_issues_count": 34,
-    "forks_count": 281
+    "forks_count": 280
   },
   {
     "full_name": "peek/peek",
-    "stargazers_count": 3176,
+    "stargazers_count": 3177,
     "open_issues_count": 18,
     "forks_count": 145
   },
   {
     "full_name": "jenkinsci/jenkins",
-    "stargazers_count": 26868,
-    "open_issues_count": 3646,
-    "forks_count": 9911
+    "stargazers_count": 26853,
+    "open_issues_count": 3665,
+    "forks_count": 9878
   },
   {
     "full_name": "getsentry/sentry",
-    "stargazers_count": 45977,
-    "open_issues_count": 2371,
-    "forks_count": 5008
+    "stargazers_count": 45996,
+    "open_issues_count": 1965,
+    "forks_count": 5010
   },
   {
     "full_name": "freeCodeCamp/freeCodeCamp",
-    "stargazers_count": 460185,
-    "open_issues_count": 142,
-    "forks_count": 47418
+    "stargazers_count": 460275,
+    "open_issues_count": 140,
+    "forks_count": 47275
   }
 ]
